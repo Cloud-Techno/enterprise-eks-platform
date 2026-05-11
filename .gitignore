@@ -1,0 +1,113 @@
+# =============================================================================
+# Enterprise EKS Platform - .gitignore
+# =============================================================================
+
+# ========================
+# Terraform
+# ========================
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfplan
+*.plan
+plan.out
+
+# ========================
+# Terraform Variables (Secrets)
+# ========================
+*.tfvars
+!*.tfvars.example
+secrets.tfvars
+
+# ========================
+# Kubernetes Secrets
+# ========================
+*-secret.yaml
+*-secrets.yaml
+kubeconfig
+kubeconfig.*
+*.kubeconfig
+
+# ========================
+# AWS Credentials
+# ========================
+.aws/
+*credentials*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ========================
+# SSH Keys
+# ========================
+*.rsa
+*.rsa.pub
+id_rsa
+id_ed25519
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example
+.envrc
+
+# ========================
+# OS & IDE
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+.vscode/
+*.swp
+*~
+
+# ========================
+# Helm
+# ========================
+*.tgz
+charts/*.tgz
+Chart.lock
+
+# ========================
+# Docker
+# ========================
+.dockerignore
+
+# ========================
+# Logs & Temp
+# ========================
+*.log
+logs/
+tmp/
+temp/
+
+# ========================
+# Security Tools
+# ========================
+trivy-results/
+.checkov/
+.tfsec/
+snyk-results/
+
+# ========================
+# Node / Python
+# ========================
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
